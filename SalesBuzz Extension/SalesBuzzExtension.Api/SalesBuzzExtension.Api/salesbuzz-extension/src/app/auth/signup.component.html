@@ -1,0 +1,14 @@
+<div class="auth-page">
+  <form class="auth-card" (ngSubmit)="submit()">
+    <h1>Create account</h1>
+    <label>Username<input [(ngModel)]="form.userName" name="userName" required maxlength="15"></label>
+    <label>Full name<input [(ngModel)]="form.fullName" name="fullName"></label>
+    <label>Email<input [(ngModel)]="form.email" name="email" type="email"></label>
+    <label>Password<input [(ngModel)]="form.password" name="password" type="password" required maxlength="15"></label>
+    <input type="hidden" [(ngModel)]="form.roleID" name="roleID">
+    <div class="error" *ngIf="error">{{ error }}</div>
+    <div class="success" *ngIf="success">{{ success }}</div>
+    <button type="submit">Sign up</button>
+    <a routerLink="/login">Back to login</a>
+  </form>
+</div>

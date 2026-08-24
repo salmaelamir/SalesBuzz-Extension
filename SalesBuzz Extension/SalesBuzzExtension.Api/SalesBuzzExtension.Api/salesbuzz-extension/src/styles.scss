@@ -1,0 +1,11 @@
+html, body { height: 100%; margin: 0; font-family: Arial, sans-serif; }
+body { background: #f7f7f7; }
+.auth-page { min-height: 100vh; display:flex; align-items:center; justify-content:center; }
+.auth-card { width:360px; padding:28px; background:#fff; border-radius:12px; box-shadow:0 4px 18px rgba(0,0,0,.12); display:flex; flex-direction:column; gap:12px; }
+.auth-card h1 { margin:0; font-size:24px; }
+.auth-card label { display:flex; flex-direction:column; gap:5px; font-weight:600; }
+.auth-card input, .auth-card select { padding:10px; border:1px solid #ccc; border-radius:6px; }
+.auth-card button { padding:10px; border:0; border-radius:6px; cursor:pointer; }
+.error { color:#b00020; }
+.success { color:#176b2d; }
+a { text-align:center; }

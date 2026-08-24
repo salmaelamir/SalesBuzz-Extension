@@ -1,0 +1,30 @@
+<div class="page">
+  <div class="topbar">
+    <div><strong>Products</strong><span *ngIf="authUser"> — {{ authUser.fullName || authUser.userName }}</span></div>
+    <button type="button" (click)="logout()">Logout</button>
+  </div>
+
+  <BI-Nav
+    PageTitle="Products"
+    [CanInsert]="true"
+    [CanUpdate]="true"
+    [CanSave]="true"
+    [CanDelete]="true"
+    [CanPrint]="false"
+    [CanViewAttachments]="false"
+    [navButtons]="navButtons"
+    [BIGrid]="grid">
+  </BI-Nav>
+
+  <BI-Grid
+    #grid
+    DomID="ProductsGrid"
+    GridName="Products"
+    [DataService]="DataService"
+    [changeSet]="changeSet"
+    [Columns]="Columns"
+    [HasPaging]="true"
+    [HasExport]="true"
+    ExportFileName="Products">
+  </BI-Grid>
+</div>
